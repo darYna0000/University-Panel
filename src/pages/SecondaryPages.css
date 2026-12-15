@@ -1,0 +1,47 @@
+.secondary-title {
+  margin: 0 0 18px;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.secondary-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+@media (min-width: 768px) {
+  .secondary-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.info-card {
+  padding: 16px 18px;
+  border-radius: var(--radius-lg);
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+}
+
+.info-card-title {
+  margin: 0 0 6px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.info-card-desc {
+  margin: 0;
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.45;
+}
+
+.settings-action-btn {
+  margin-top: 12px;
+  padding: 10px 16px;
+  border-radius: var(--radius-pill);
+  background-color: var(--accent-blue-soft);
+  color: var(--accent-blue);
+  font-size: 13px;
+  font-weight: 600;
+}

@@ -1,0 +1,264 @@
+.search-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 22px;
+}
+
+.search-page-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.search-header-spacer {
+  width: 38px;
+}
+
+.search-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+@media (min-width: 1024px) {
+  .search-layout {
+    grid-template-columns: 440px 1fr;
+    align-items: start;
+    gap: 32px;
+  }
+}
+
+.search-section {
+  margin-bottom: 20px;
+}
+
+/* Вибір університету */
+.uni-dropdown-wrap {
+  position: relative;
+}
+
+.uni-select-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 14px;
+  border-radius: var(--radius-lg);
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  text-align: left;
+  transition: background-color var(--transition-fast);
+}
+
+.uni-select-btn:hover {
+  background-color: var(--bg-card-hover);
+}
+
+.uni-crest {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background-color: #ffffff;
+  color: #1c1c1e;
+  font-size: 11px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.uni-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.uni-name {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.uni-city {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.uni-chevron {
+  color: var(--text-secondary);
+  display: inline-flex;
+  flex-shrink: 0;
+}
+
+.uni-menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  z-index: 25;
+  padding: 6px;
+  border-radius: var(--radius-lg);
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-strong);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.6);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.uni-option {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  text-align: left;
+  transition: background-color var(--transition-fast);
+}
+
+.uni-option:hover {
+  background-color: rgba(255, 255, 255, 0.06);
+}
+
+.uni-option--active {
+  background-color: var(--accent-blue-soft);
+}
+
+.uni-option-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.uni-option-city {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+/* 4 типи розкладу */
+.type-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.type-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px;
+  border-radius: var(--radius-lg);
+  background-color: var(--bg-card);
+  border: 1.5px solid var(--border-subtle);
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-primary);
+  transition: background-color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.type-btn:hover {
+  background-color: var(--bg-card-hover);
+}
+
+.type-btn-icon {
+  color: var(--text-secondary);
+  display: inline-flex;
+}
+
+.type-btn--active {
+  border-color: var(--accent-blue);
+  background-color: rgba(10, 132, 255, 0.08);
+}
+
+.type-btn--active .type-btn-icon {
+  color: var(--accent-blue);
+}
+
+/* Поле пошуку */
+.search-text-input {
+  width: 100%;
+  padding: 15px 16px;
+  border-radius: var(--radius-lg);
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  font-size: 16px;
+  color: var(--text-primary);
+  outline: none;
+  transition: border-color var(--transition-fast);
+}
+
+.search-text-input::placeholder {
+  color: var(--text-muted);
+}
+
+.search-text-input:focus {
+  border-color: var(--accent-blue);
+}
+
+/* Перемикач семестру */
+.semester-track {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  padding: 4px;
+  border-radius: var(--radius-pill);
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+}
+
+.semester-btn {
+  padding: 9px 12px;
+  border-radius: var(--radius-pill);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.semester-btn--active {
+  background-color: #5c5c60;
+  color: var(--text-primary);
+}
+
+/* Велика кнопка Пошук */
+.search-submit-btn {
+  width: 100%;
+  padding: 15px 20px;
+  border-radius: var(--radius-pill);
+  background-color: var(--bg-control);
+  color: var(--text-primary);
+  font-size: 16px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 6px;
+  transition: background-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.search-submit-btn:hover {
+  background-color: var(--accent-blue);
+}
+
+.search-submit-btn:active {
+  transform: scale(0.99);
+}
+
+.search-results-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.search-hint-box {
+  padding: 18px;
+  border-radius: var(--radius-lg);
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
